@@ -76,3 +76,8 @@ $ createdb -E UTF-8 -l ja_JP.UTF-8 -O redmine -T template0 redmine
 # chmod 755 /var/opt/git/repository.git/hooks/post-receive
 # chown apache:apache /var/opt/git/repository.git/hooks/post-receive
 ~~~
+## バージョンアップ
+見たら解る
+~~~
+# ls -l /usr/local/share/gems/gems/passenger-6.1.8/buildout/ruby/
+~~~
